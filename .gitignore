@@ -1,0 +1,13 @@
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (на всякий случай — если позже добавим инструментарий)
+node_modules/
+
+# Логи
+*.log
